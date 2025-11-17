@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="300dp"
+    android:viewportWidth="200"
+    android:viewportHeight="300">
+
+    <!-- Traffic light frame -->
+    <path
+        android:fillColor="#333333"
+        android:strokeColor="#000000"
+        android:strokeWidth="2"
+        android:pathData="M20,10 h160 v280 h-160 z" />
+
+    <!-- Red light (ON) -->
+    <path
+        android:fillColor="#FF0000"
+        android:pathData="M100,70
+                          m-35,0
+                          a35,35 0 1,0 70,0
+                          a35,35 0 1,0 -70,0" />
+
+    <!-- Yellow light (OFF) -->
+    <path
+        android:fillColor="#444444"
+        android:pathData="M100,150
+                          m-35,0
+                          a35,35 0 1,0 70,0
+                          a35,35 0 1,0 -70,0" />
+
+    <!-- Green light (OFF) -->
+    <path
+        android:fillColor="#444444"
+        android:pathData="M100,230
+                          m-35,0
+                          a35,35 0 1,0 70,0
+                          a35,35 0 1,0 -70,0" />
+
+</vector>
